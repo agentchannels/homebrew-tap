@@ -1,8 +1,8 @@
 class Ach < Formula
   desc "Connect Claude Managed Agents to messaging channels like Slack"
   homepage "https://github.com/agentchannels/agentchannels"
-  url "https://registry.npmjs.org/agentchannels/-/agentchannels-0.1.2.tgz"
-  sha256 "ffee45bc0fd311b4cc5266d1cec0da3903b4ef6c6b0d086e0e4f305bdf2d1f2e"
+  url "https://registry.npmjs.org/agentchannels/-/agentchannels-0.1.3.tgz"
+  sha256 "f2d7caf87b4394b9659d901ce3ce13e593a4aa69d869a89af180abf398ee6da7"
   license "Apache-2.0"
 
   depends_on "node@22"
